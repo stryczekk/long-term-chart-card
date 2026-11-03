@@ -125,7 +125,9 @@ test("isProxyMissing: 404 (never loaded) and 503 (not configured)", () => {
 test("translate: language, fallback to English, placeholders", () => {
   assert.equal(card.translate("pl", "loading"), "Wczytywanie...");
   assert.equal(card.translate("pl-PL", "loading"), "Wczytywanie...");
-  assert.equal(card.translate("de", "loading"), "Loading...");
+  assert.equal(card.translate("fr", "loading"), "Loading...");
+  assert.equal(card.translate("de", "loading"), "Wird geladen...");
+  assert.equal(card.translate("de-AT", "period_days", { n: 7 }), "7 Tage");
   assert.equal(card.translate("en", "stats_failed", { reason: "boom" }), "Could not load statistics: boom");
 });
 

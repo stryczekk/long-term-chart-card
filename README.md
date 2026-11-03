@@ -29,7 +29,7 @@ Assistant **long-term statistics** (no extra software), or from
 - **readable grid**: round steps (22, 24, 26 — not 21.7, 23.4), optional
   step floors so a quiet day does not look like a storm
 - works on a phone: tap to see values, the tooltip stays for a few seconds
-- follows your Home Assistant language (English, Polish) and number format
+- follows your Home Assistant language (English, Polish, German) and number format
 - **works remotely** — the card only ever talks to Home Assistant, never to
   a database directly
 
