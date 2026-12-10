@@ -29,7 +29,7 @@
 
 
 export const CARD_NAME = "long-term-chart-card";
-export const VERSION = "1.5.0";
+export const VERSION = "1.5.1";
 
 // Nine distinct hues - six were one cycle too few for eight room sensors.
 export const COLORS = [
